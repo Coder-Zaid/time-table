@@ -9,7 +9,7 @@
     7,
     8
   ],
-  "variables_count": 20289,
-  "constraints_count": 7308,
+  "variables_count": 20755,
+  "constraints_count": 7831,
   "solver_status": "Optimal (HiGHS Status 7: Optimal)"
 }
